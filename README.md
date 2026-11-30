@@ -1,6 +1,4 @@
-# List of Cool GSAP Projects
-
----
+# Worthy GSAP Projects
 
 1. https://github.com/vipulkumar-dev/portfolio
 2. https://github.com/vipulkumar-dev/Portfolio-old
@@ -58,4 +56,32 @@
 54. https://github.com/cesarolvr/slider-nextjs-gsap-app
 55. https://github.com/abolfazlNik/DevPortfolio
 56. https://github.com/Gagandeep-2003/landing-page-gsap-locomotive
-57. 
+
+## Nov 2026 (Collected)
+
+57. https://github.com/Odelola/inertia-keerthi-awwwards (https://inertia-keerthi.netlify.app/)
+58. https://github.com/MAGGIx1404/webgl-template
+59. https://github.com/rishilahoti/portfolio_new (https://rishilahoti.vercel.app/)
+60. https://github.com/thounny/awwwards_zentry (https://awwwards-zentry-three.vercel.app/)
+61. https://github.com/MAGGIx1404/awwward-rebuild-SOTD--1
+62. https://github.com/lightlessdays/Cynthia-Ugwu (https://lightlessdays.github.io/Cynthia-Ugwu/)
+63. https://themonolithproject.net/ (https://themonolithproject.net/)
+64. https://github.com/elizadoltu/portfolio (https://cerulean-rugelach-60baac.netlify.app/)
+65. https://github.com/sahidbalwa/gsap-awwward-website (https://spylt-clone-flax.vercel.app/)
+66. https://github.com/heisjuanda/portfolio (https://juandamoreno.dev/)
+67. https://github.com/brf153/Mojito (https://mojito-seven-puce.vercel.app/)
+68. https://github.com/Chanirulk/Awwwards-remake-CHANIRU-V2
+69. https://github.com/wistant/Obys.agency (https://obys-wistant.vercel.app/)
+70. https://github.com/dhruvin-sarkar/L-Hamilton (https://l-hamilton.vercel.app/)
+71. https://github.com/SAIKO9X/portfolio-photographer
+72. https://github.com/akobirjontulqinovfuture/elitetoolz-v2 (https://akobirjontulqinovfuture.github.io/elitetoolz-v2/) ⭐
+73. https://github.com/mdashfaqh14/site-director (https://mdashfaqh14.github.io/site-director/)
+74. https://github.com/Ayush-delta/PortFolio (https://port-folio-six-gamma.vercel.app/)
+75. 
+
+### 30 Nov 2026
+
+76. https://github.com/mouadbt/goldenbaymedia-homepage-prototype (https://mouadbt.github.io/goldenbaymedia-homepage-prototype/)
+77. https://github.com/kr8tiv-ai/hitchhikers-guide-to-web-design (https://antihero.community/)
+78. https://github.com/annoris/kairo (https://annoris.github.io/kairo/)
+79. 
