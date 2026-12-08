@@ -84,4 +84,5 @@
 76. https://github.com/mouadbt/goldenbaymedia-homepage-prototype (https://mouadbt.github.io/goldenbaymedia-homepage-prototype/)
 77. https://github.com/kr8tiv-ai/hitchhikers-guide-to-web-design (https://antihero.community/)
 78. https://github.com/annoris/kairo (https://annoris.github.io/kairo/)
-79. 
+79. https://github.com/skabeche/skizophonic-nuxt
+80. 
